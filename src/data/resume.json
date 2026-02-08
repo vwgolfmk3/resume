@@ -1,0 +1,78 @@
+{
+  "basics": {
+    "name": "Brian Wang",
+    "label": "Consultant | Product Owner",
+    "email": "bsfm@duck.com",
+    "phone": "(+61) 0400-000-000",
+    "summary": "Full-stack developer with a passion for building interactive and user-friendly applications. Experienced in React, Node.js, and modern web technologies.",
+    "location": {
+      "city": "Melbourne, Victoria",
+      "region": "Australia"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "brianwangx",
+        "url": "https://www.linkedin.com/in/brianwangx/"
+      },
+      {
+        "network": "GitHub",
+        "username": "brianwangx",
+        "url": "https://github.com/brianwangx"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "Tech Corp",
+      "position": "Senior Software Engineer",
+      "startDate": "2022-01-01",
+      "endDate": "Present",
+      "summary": "Leading the development of the core platform...",
+      "highlights": [
+        "Implemented new feature X",
+        "Improved performance by 50%"
+      ]
+    },
+    {
+      "company": "Startup Inc",
+      "position": "Software Engineer",
+      "startDate": "2020-05-01",
+      "endDate": "2021-12-31",
+      "summary": "Developed the MVP...",
+      "highlights": [
+        "Built the frontend using React",
+        "Deployed to AWS"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Technology",
+      "area": "Computer Science",
+      "studyType": "Bachelor",
+      "startDate": "2016-09-01",
+      "endDate": "2020-05-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Web Development",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "Git",
+        "Docker",
+        "AWS"
+      ]
+    }
+  ]
+}
